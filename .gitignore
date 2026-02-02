@@ -1,0 +1,28 @@
+# ===== Build artifacts =====
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+
+# ===== CMake =====
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs & temp =====
+*.log
+tmp/
